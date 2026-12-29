@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>합격노트랩 · 자격증 필기 무료 자료 나눔</title>
+  <meta name="description" content="2027 최신 개정 반영 자격증 필기 2단 압축 요약. 로그인 없이 무료 자료를 바로 받아 보고, 필요하면 전범위 요약노트로 빠르게 마무리하세요." />
+  <meta property="og:title" content="합격노트랩 · 자격증 필기 무료 자료 나눔" />
+  <meta property="og:description" content="컴활 1급·2급, 한능검 심화 무료 자료 바로 받기 / 전범위 2단 압축 요약노트" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --navy: #14264A;
+      --slate: #5B6E8C;
+      --bg: #F3F5F8;
+      --card: #FFFFFF;
+      --line: #E2E7EF;
+      --text: #161E2E;
+      --muted: #647084;
+      --free-bg: #14264A;
+      --free-hover: #1D3566;
+      --badge: #EDF2F9;
+      --accent: #2563EB;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 28px 16px 48px;
+    }
+    .wrap {
+      max-width: 460px;
+      margin: 0 auto;
+    }
+    .profile {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    .avatar {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 4px 14px rgba(20, 38, 74, 0.14);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin: 0 0 4px;
+      color: var(--navy);
+    }
+    .sub {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .notice {
+      background: #EBF1FA;
+      border: 1px solid #D5E0F0;
+      color: #203457;
+      font-size: 12.5px;
+      border-radius: 12px;
+      padding: 10px 13px;
+      text-align: center;
+      margin-bottom: 18px;
+      font-weight: 600;
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate);
+      letter-spacing: 0.03em;
+      margin: 18px 2px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .section-label span {
+      font-weight: 500;
+      color: var(--muted);
+      font-size: 11.5px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.035);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--badge);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .price-pill {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+    .card h2 {
+      font-size: 16px;
+      font-weight: 800;
+      margin: 0 0 4px;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .card p {
+      font-size: 12.8px;
+      color: var(--muted);
+      margin: 0 0 13px;
+    }
+    .btns {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 11px;
+      font-size: 13.8px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.08s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.985); }
+    .btn-free {
+      background: var(--free-bg);
+      color: #FFFFFF;
+    }
+    .btn-free:hover { background: var(--free-hover); }
+    .btn-buy {
+      background: #FFFFFF;
+      color: var(--navy);
+      border: 1.5px solid #CFD8E6;
+      font-size: 13.2px;
+      padding: 10.5px 14px;
+    }
+    .btn-buy:hover { background: #F8FAFC; border-color: #9FB0C8; }
+    .allpass {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 18px 16px;
+      margin-top: 18px;
+      text-align: center;
+    }
+    .allpass .badge-ap {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      background: rgba(255, 255, 255, 0.16);
+      color: #FFFFFF;
+      padding: 3px 9px;
+      border-radius: 99px;
+      margin-bottom: 8px;
+    }
+    .allpass h3 {
+      font-size: 16.5px;
+      font-weight: 800;
+      margin: 0 0 5px;
+      letter-spacing: -0.02em;
+    }
+    .allpass p {
+      font-size: 12.6px;
+      color: rgba(255, 255, 255, 0.82);
+      margin: 0 0 13px;
+    }
+    .btn-ap {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+    .footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 11.8px;
+      color: #7A8699;
+      line-height: 1.6;
+    }
+    .footer a {
+      color: var(--slate);
+      text-decoration: underline;
+      margin: 0 6px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header class="profile">
+      <img class="avatar" src="profile.png" alt="합격노트랩" />
+      <h1>합격노트랩</h1>
+      <p class="sub">자격증 필기 2단 압축 요약 · 무료 자료 나눔</p>
+    </header>
+
+    <div class="notice">
+      로그인·결제 없이 아래 <strong>무료 자료</strong> 버튼을 누르면 바로 열려요
+    </div>
+
+    <div class="section-label">
+      종목별 자료 모음
+      <span>2027 개정 반영</span>
+    </div>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="tag">2027 컴활 1급 필기</span>
+        <span class="price-pill">전범위 12쪽</span>
+      </div>
+      <h2>컴퓨터활용능력 1급 필기 핵심 요약</h2>
+      <p>컴퓨터 일반 · 스프레드시트 · 데이터베이스 핵심만 2단으로 압축했어요.</p>
+      <div class="btns">
+        <a class="btn btn-free" href="files/comhwal1_free.pdf" target="_blank" rel="noopener">무료 자료 바로 받기 (PDF)</a>
+        <a class="btn btn-buy" href="https://ctee.kr/item/store/142499" target="_blank" rel="noopener">전범위 요약노트 구매 · 3,900원</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="tag">2027 컴활 2급 필기</span>
+        <span class="price-pill">전범위 8쪽</span>
+      </div>
+      <h2>컴퓨터활용능력 2급 필기 핵심 요약</h2>
+      <p>시험 직전 빠르게 돌리기 좋은 2단 출력용 압축 정리본이에요.</p>
+      <div class="btns">
+        <a class="btn btn-free" href="files/comhwal2_free.pdf" target="_blank" rel="noopener">무료 자료 바로 받기 (PDF)</a>
+        <a class="btn btn-buy" href="https://ctee.kr/item/store/142513" target="_blank" rel="noopener">전범위 요약노트 구매 · 2,900원</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="card-top">
+        <span class="tag">한능검 심화</span>
+        <span class="price-pill">전범위 12쪽</span>
+      </div>
+      <h2>한국사능력검정시험 심화 핵심 요약</h2>
+      <p>선사부터 현대까지 자주 나오는 흐름·비교표·체크 문항을 한 번에 정리했어요.</p>
+      <div class="btns">
+        <a class="btn btn-free" href="files/hanguksa_free.pdf" target="_blank" rel="noopener">무료 자료 바로 받기 (PDF)</a>
+        <a class="btn btn-buy" href="https://ctee.kr/item/store/144464" target="_blank" rel="noopener">전범위 요약노트 구매 · 2,900원</a>
+      </div>
+    </article>
+
+    <section class="allpass">
+      <span class="badge-ap">전 상품 0원</span>
+      <h3>합격노트랩 올패스 (월 4,900원)</h3>
+      <p>자격증 2개 이상 준비하시면 단건보다 올패스가 훨씬 이득이에요.<br />앞으로 올라오는 신작 요약노트도 모두 무료로 받으실 수 있어요.</p>
+      <a class="btn btn-ap" href="https://ctee.kr/place/passnotelab/membership" target="_blank" rel="noopener">올패스 멤버십 보러 가기</a>
+    </section>
+
+    <footer class="footer">
+      <div>© 합격노트랩 · 무료 자료는 로그인 없이 바로 열람·저장할 수 있어요.</div>
+      <div>
+        <a href="https://ctee.kr/place/passnotelab" target="_blank" rel="noopener">크티 스토어</a>
+        <a href="https://passnotelab.blogspot.com" target="_blank" rel="noopener">블로그 정리글</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
